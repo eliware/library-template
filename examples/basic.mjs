@@ -1,3 +1,3 @@
-import { createBasicExampleGreeting } from "../src/examples/basic.mjs";
+import createBasicExampleGreeting from "../src/examples/basic.mjs";
 
 console.log(createBasicExampleGreeting());

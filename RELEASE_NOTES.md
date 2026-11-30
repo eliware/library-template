@@ -1,5 +1,13 @@
 # Release Notes
 
+## 16.0.0 — 2026-11-30
+
+### Changed
+
+- Upgrade `@eliware/test` to 16.0.0 and refresh the locked dependencies.
+- Set the package version to 16.0.0 and the repository directive version to 16.0.
+- Use default exports for source methods and allow only the documented environment example files.
+
 ## 15.0.1 — 2026-10-26
 
 ### Changed

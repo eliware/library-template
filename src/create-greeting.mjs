@@ -1,3 +1,3 @@
-export function createGreeting(name = "world") {
+export default function createGreeting(name = "world") {
   return "Hello, " + name + "!";
 }

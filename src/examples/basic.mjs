@@ -1,5 +1,5 @@
-import { createGreeting } from "../create-greeting.mjs";
+import createGreeting from "../create-greeting.mjs";
 
-export function createBasicExampleGreeting() {
+export default function createBasicExampleGreeting() {
   return createGreeting("Eli");
 }

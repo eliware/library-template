@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { createGreeting } from "../src/create-greeting.mjs";
+import createGreeting from "../src/create-greeting.mjs";
 
 test("uses the default name when omitted", () => {
   expect(createGreeting()).toBe("Hello, world!");
