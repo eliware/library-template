@@ -2,13 +2,19 @@
   "name": "@eliware/library-template",
   "version": "16.0.0",
   "type": "module",
-  "description": "A starting point for Eliware Node.js libraries that use native ESM.",
+  "description": "A starting point for Eliware Node.js libraries that use native ESM and shared common utilities.",
   "keywords": [
     "eliware",
     "library",
     "template",
     "nodejs",
-    "esm"
+    "esm",
+    "common",
+    "shared-utilities",
+    "logging",
+    "paths",
+    "signals",
+    "snowflake"
   ],
   "private": false,
   "publishConfig": {
@@ -38,6 +44,9 @@
   },
   "engines": {
     "node": ">=26"
+  },
+  "dependencies": {
+    "@eliware/common": "^16.0.0"
   },
   "devDependencies": {
     "@eliware/test": "^16.0.0",

@@ -37,6 +37,19 @@ Keep each document in the repository that owns its content. Update its nearest i
 
 ## Library
 
+Keep `@eliware/common` in every derived library's runtime dependencies.
+Pass a structured, redacted `@eliware/common` logger to every library component that logs.
+Add useful `DEBUG`, `INFO`, `WARN`, and `ERROR` messages for applicable events.
+When ESM code requires file paths, use `path(import.meta, ...)` from `@eliware/common`.
+When a library owns resources, expose cleanup methods for consumer applications.
+Do not add process signal handlers inside a library.
+
+Let consumer applications call cleanup methods from `registerSignals` in `@eliware/common`.
+When code requires unique IDs, use Snowflake IDs from `@eliware/common`.
+Use Snowflake IDs by default for new unique IDs.
+Keep UUID or auto-increment values only when compatibility requires them.
+Keep Snowflake IDs as decimal strings in JavaScript and JSON.
+
 Run focused tests first during development.
 Run one test file with `npm test -- tests/path/to/example.test.mjs`.
 Run multiple test files with `npm test -- tests/path/to/first.test.mjs tests/path/to/second.test.mjs`.

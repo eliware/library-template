@@ -1,6 +1,6 @@
 # Usage
 
-This template demonstrates a small native ESM library. Native ESM uses JavaScript `import` and `export` statements.
+This template demonstrates a small native ESM library with `@eliware/common` utilities. Native ESM uses JavaScript `import` and `export` statements.
 
 > After you create a repository from this template, replace this document with usage instructions for the derived library.
 
@@ -21,6 +21,8 @@ Use an ESM project to import the sample API.
 8. Remove or adapt `.github/workflows/npm.yaml` when the derived library does not publish to npm.
 9. Run the validation commands before you share or publish the derived library.
 
+Keep `@eliware/common` in the derived library's runtime dependencies.
+
 The package name `@eliware/library-template` is not available from npm. Do not use it as an installable package name.
 
 ## Run the sample
@@ -34,11 +36,47 @@ node examples/basic.mjs
 The command prints:
 
 ```text
+{"level":"info","message":"Greeting created","characterCount":11}
 Hello, Eli!
 ```
 
 The example calls `createGreeting` with the name `Eli`.
 Read the [API reference](api.md) for details about this function.
+
+Run `node examples/common.mjs` to see JSON logging and text redaction with `@eliware/common`.
+
+## Use shared utilities
+
+Keep `@eliware/common` as a runtime dependency in every derived library.
+Pass a structured, redacted logger from `@eliware/common` to every library component that logs.
+Add useful `DEBUG`, `INFO`, `WARN`, and `ERROR` messages for applicable events.
+
+```js
+import { createLogger, redactText } from "@eliware/common";
+
+const logger = createLogger({ format: "json" });
+logger.info("Example value", { value: redactText("token=example-token") });
+```
+
+When ESM code requires file paths, use `path(import.meta, ...)` from `@eliware/common`.
+Use common Snowflake IDs when code requires unique IDs.
+Use Snowflake IDs by default for new unique IDs.
+Keep UUID or auto-increment values only when compatibility requires them.
+Keep Snowflake IDs as decimal strings in JavaScript and JSON.
+Read the [`@eliware/common` API reference](https://github.com/eliware/common/blob/main/docs/api.md) for all exports.
+
+## Support application shutdown
+
+Do not add process signal handlers inside a library.
+Expose cleanup methods so consumer applications can manage library resources.
+Let the consumer application call cleanup methods from `registerSignals` in `@eliware/common`.
+
+```js
+import { registerSignals } from "@eliware/common";
+
+const service = createService({ logger });
+registerSignals({ log: logger, shutdownHook: () => service.close() });
+```
 
 ## Import a published derived library
 

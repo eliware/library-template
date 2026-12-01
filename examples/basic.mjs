@@ -1,3 +1,6 @@
+import { createLogger } from "@eliware/common";
 import createBasicExampleGreeting from "../src/examples/basic.mjs";
 
-console.log(createBasicExampleGreeting());
+const logger = createLogger({ format: "json" });
+
+console.log(createBasicExampleGreeting({ logger }));

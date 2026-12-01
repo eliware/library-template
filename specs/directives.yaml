@@ -4,7 +4,16 @@ directives:
   - id: E-100.0
     dos:
       - Provide a native ESM library template with a sample API, types,
-        documentation, examples, and release guidance.
+        shared common utilities, documentation, examples, and release guidance.
+      - Keep @eliware/common as a runtime dependency in every derived library.
+      - Pass a structured, redacted common logger to each library component that logs.
+      - Add useful `DEBUG`, `INFO`, `WARN`, and `ERROR` messages for applicable events.
+      - Use common ESM path helpers when code requires cross-platform file paths.
+      - Expose cleanup methods for consumer applications that use common signal handling.
+      - Use common Snowflake IDs when code requires unique IDs.
+      - Use Snowflake IDs by default for new unique IDs.
+      - Keep UUID or auto-increment values only when compatibility requires them.
+      - Keep Snowflake IDs as decimal strings in JavaScript and JSON.
       - Replace template identity, sample API, and package metadata when creating a derived library.
     donts:
       - Do not publish template identity, sample API, or placeholder metadata as a finished library.

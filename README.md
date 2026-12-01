@@ -2,7 +2,7 @@
 
 ## @eliware/library-template [![npm](https://img.shields.io/npm/v/@eliware/library-template)](https://www.npmjs.com/package/@eliware/library-template) [![License](https://img.shields.io/github/license/eliware/library-template)](https://github.com/eliware/library-template/blob/main/LICENSE) [![CI](https://github.com/eliware/library-template/actions/workflows/ci.yaml/badge.svg)](https://github.com/eliware/library-template/actions/workflows/ci.yaml)
 
-A starting point for Eliware Node.js libraries that use native ESM.
+A starting point for Eliware Node.js libraries that use native ESM and shared common utilities.
 
 ## Table of Contents
 
@@ -23,7 +23,7 @@ A starting point for Eliware Node.js libraries that use native ESM.
 
 ## Features
 
-Start a Node.js library with a sample ESM API, TypeScript declarations, tests, and examples.
+Start a Node.js library with injectable logging, ESM paths, signal cleanup guidance, Snowflake IDs, a sample API, types, tests, and examples.
 
 ## Requirements
 

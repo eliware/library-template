@@ -7,7 +7,7 @@ This directory explains the sample API and how to adapt this template.
 ## Start here
 
 - Read [Usage](usage.md) to create, validate, and publish a derived library.
-- Read [API reference](api.md) for the sample package export and its behavior.
+- Read [API reference](api.md) for logger options, path helpers, and Snowflake IDs.
 
 ## Template status
 
