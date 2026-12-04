@@ -1,4 +1,4 @@
-version: "16.0"
+version: "17.0"
 description: Local requirements for the Eliware library template.
 directives:
   - id: E-100.0
@@ -15,5 +15,6 @@ directives:
       - Keep UUID or auto-increment values only when compatibility requires them.
       - Keep Snowflake IDs as decimal strings in JavaScript and JSON.
       - Replace template identity, sample API, and package metadata when creating a derived library.
+      - "## npm publication"
     donts:
       - Do not publish template identity, sample API, or placeholder metadata as a finished library.

@@ -1,18 +1,18 @@
 # Release Notes
 
-## 16.0.0 — 2026-12-01
+## 17.0.0 — 2026-12-04
 
 ### Added
 
-- Add `@eliware/common` as a runtime dependency with examples for structured, redacted logging, ESM paths, and Snowflake IDs.
+- Add @eliware/common as a runtime dependency with examples for structured, redacted logging, ESM paths, and Snowflake IDs.
 - Add injectable logging to the sample greeting with useful debug, info, warning, and error messages.
 - Document cleanup methods for consumer applications that use common signal handling.
 
 ### Changed
 
-- Upgrade `@eliware/test` to 16.0.0 and refresh the locked dependencies.
-- Set the package version to 16.0.0 and the repository directive version to 16.0.
-- Use default exports for source methods and allow only `.env.example` files.
+- Upgrade @eliware/test to 17.0.0 and refresh the locked dependencies.
+- Set the package version to 17.0.0 and the repository directive version to 17.0.
+- Use default exports for source methods and allow only .env.example files.
 - Expand template guidance for shared utilities, cross-platform paths, signal handling, and unique IDs.
 
 ## 15.0.1 — 2026-10-26
