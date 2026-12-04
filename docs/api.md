@@ -80,7 +80,10 @@ registerSignals({ log: logger, shutdownHook: () => service.close() });
 ## TypeScript
 
 The package includes `src/index.d.ts` as its TypeScript declaration.
-The declaration accepts an unknown input value, logger options, and a string result.
+The declaration uses TypeScript's `unknown` type for `name`.
+This type lets callers pass any value at compile time.
+At runtime, the function throws `TypeError` when `name` is not a string.
+The declaration also describes logger options and the string result.
 
 ```ts
 import { createLogger } from "@eliware/common";
