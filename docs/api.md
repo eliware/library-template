@@ -8,20 +8,20 @@ Its `@eliware/common` runtime dependency provides shared utilities for derived l
 ## `createGreeting`
 
 ```ts
-createGreeting(name?: string, options?: CreateGreetingOptions): string
+createGreeting(name?: unknown, options?: CreateGreetingOptions): string
 ```
 
 Create a greeting for a name.
 
-| Input     | Type                    | Required | Description                                  |
-| --------- | ----------------------- | -------- | -------------------------------------------- |
-| `name`    | `string`                | No       | The name to include. The default is `world`. |
-| `options` | `CreateGreetingOptions` | No       | Options for injecting a structured logger.   |
+| Input     | Type                    | Required | Description                                 |
+| --------- | ----------------------- | -------- | ------------------------------------------- |
+| `name`    | `unknown`               | No       | A value to include. The default is `world`. |
+| `options` | `CreateGreetingOptions` | No       | Options for injecting a structured logger.  |
 
 The function returns `Hello, <name>!`.
 If you omit `name` or pass `undefined`, the function uses `world`.
-The function keeps the supplied string as written.
-It does not remove spaces or change the supplied string.
+The function keeps a supplied string as written.
+It does not remove spaces or change a supplied string.
 
 The logger redacts the name in debug metadata.
 It logs an error and throws `TypeError` when `name` is not a string.
@@ -64,10 +64,23 @@ logger.info("Configuration path ready", { configPath, id: createId() });
 Keep generated Snowflake IDs as decimal strings in JavaScript and JSON.
 Read the [`@eliware/common` API reference](https://github.com/eliware/common/blob/main/docs/api.md) for all exports.
 
+## Support application shutdown
+
+The sample API owns no resources that require cleanup.
+When a derived library owns resources, expose a cleanup method such as `close`.
+Let the consumer application call that method from `registerSignals` in `@eliware/common`.
+
+```js
+import { registerSignals } from "@eliware/common";
+
+const service = createService({ logger });
+registerSignals({ log: logger, shutdownHook: () => service.close() });
+```
+
 ## TypeScript
 
 The package includes `src/index.d.ts` as its TypeScript declaration.
-The declaration describes the string input, logger options, and string result.
+The declaration accepts an unknown input value, logger options, and a string result.
 
 ```ts
 import { createLogger } from "@eliware/common";

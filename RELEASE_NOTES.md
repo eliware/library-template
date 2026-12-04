@@ -14,6 +14,8 @@
 - Set the package version to 17.0.0 and the repository directive version to 17.0.
 - Use default exports for source methods and allow only .env.example files.
 - Expand template guidance for shared utilities, cross-platform paths, signal handling, and unique IDs.
+- Clarify that the template is not currently published and that its workflow can publish matching version tags.
+- Document the TypeScript input validation and the cleanup workflow for derived libraries.
 
 ## 15.0.1 — 2026-10-26
 

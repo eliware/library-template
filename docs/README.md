@@ -7,11 +7,11 @@ This directory explains the sample API and how to adapt this template.
 ## Start here
 
 - Read [Usage](usage.md) to create, validate, and publish a derived library.
-- Read [API reference](api.md) for logger options, path helpers, and Snowflake IDs.
+- Read [API reference](api.md) for logger options, path helpers, cleanup guidance, and Snowflake IDs.
 
 ## Template status
 
-This repository provides a sample library. The `@eliware/library-template` package is not published on npm. Create a derived repository and set its package name before you install or publish the derived package.
+This repository provides a sample library. The `@eliware/library-template` package is not currently published on npm. The repository has a workflow that can publish matching version tags. Create a derived repository and set its package name before you install or publish the derived package.
 
 ## Validate changes
 

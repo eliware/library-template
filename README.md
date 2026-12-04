@@ -23,7 +23,8 @@ A starting point for Eliware Node.js libraries that use native ESM and shared co
 
 ## Features
 
-Start a Node.js library with injectable logging, ESM paths, signal cleanup guidance, Snowflake IDs, a sample API, types, tests, and examples.
+Start a Node.js library with a sample API, injectable logging, types, tests, and examples.
+Read guidance for shared utilities, ESM paths, signal cleanup, and Snowflake IDs when you build a derived library.
 
 ## Requirements
 
@@ -36,7 +37,8 @@ See [setup guidance](docs/usage.md) for the steps.
 
 ## Usage
 
-The template is not published to npm. Read the [user guide](docs/README.md) and [release notes](RELEASE_NOTES.md).
+The template package is not currently published to npm. The repository has a workflow that can publish matching version tags.
+Read the [user guide](docs/README.md) and [release notes](RELEASE_NOTES.md).
 
 ## Development
 

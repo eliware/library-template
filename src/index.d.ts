@@ -9,4 +9,4 @@ export interface CreateGreetingOptions {
   logger?: GreetingLogger;
 }
 
-export function createGreeting(name?: string, options?: CreateGreetingOptions): string;
+export function createGreeting(name?: unknown, options?: CreateGreetingOptions): string;
