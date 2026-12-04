@@ -4,18 +4,19 @@
 
 ### Added
 
-- Add @eliware/common as a runtime dependency with examples for structured, redacted logging, ESM paths, and Snowflake IDs.
-- Add injectable logging to the sample greeting with useful debug, info, warning, and error messages.
-- Document cleanup methods for consumer applications that use common signal handling.
+- Add `@eliware/common` as a runtime dependency and include an example for structured logging, redaction, paths, and Snowflake IDs.
+- Add injectable structured logging to `createGreeting` with redacted name metadata and useful level-specific messages.
+- Document a consumer shutdown pattern that calls library cleanup from `registerSignals`.
 
 ### Changed
 
-- Upgrade @eliware/test to 17.0.0 and refresh the locked dependencies.
-- Set the package version to 17.0.0 and the repository directive version to 17.0.
-- Use default exports for source methods and allow only .env.example files.
-- Expand template guidance for shared utilities, cross-platform paths, signal handling, and unique IDs.
-- Clarify that the template is not currently published and that its workflow can publish matching version tags.
-- Document the TypeScript input validation and the cleanup workflow for derived libraries.
+- Upgrade `@eliware/test` to 17.0.0, refresh locked dependencies, and set package and directive versions to 17.0.0 and 17.0.
+- Align package metadata and the README description with shared common utilities.
+- Use default exports for source methods and add focused test commands for maintainers.
+- Expand template and maintainer guidance for common utilities, logging, paths, Snowflake IDs, and consumer cleanup.
+- Update the API and TypeScript declaration to describe logger options and validate unknown name inputs.
+- Clarify that the template package is not currently published and describe the matching-tag publication workflow.
+- Git ignores all `.env` files except `.env.example`, as the updated guides and examples describe.
 
 ## 15.0.1 — 2026-10-26
 
