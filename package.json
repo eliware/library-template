@@ -1,6 +1,6 @@
 {
   "name": "@eliware/library-template",
-  "version": "17.0.0",
+  "version": "17.0.1",
   "type": "module",
   "description": "A starting point for Eliware Node.js libraries that use native ESM and shared common utilities.",
   "keywords": [

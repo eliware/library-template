@@ -1,5 +1,12 @@
 # Release Notes
 
+## 17.0.1 — 2026-12-04
+
+### Changed
+
+- Upgrade `@eliware/common` to 17.0.0 and set the package version to 17.0.1.
+- Refresh the package lock for the updated runtime dependency.
+
 ## 17.0.0 — 2026-12-04
 
 ### Added
