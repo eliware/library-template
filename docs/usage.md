@@ -48,6 +48,7 @@ Run `node examples/common.mjs` to see JSON logging and text redaction with `@eli
 ## Use shared utilities
 
 Keep `@eliware/common` as a runtime dependency in every derived library.
+If the derived package does not list this dependency, run `npm install @eliware/common` from its root.
 Pass a structured, redacted logger from `@eliware/common` to every library component that logs.
 Add useful `DEBUG`, `INFO`, `WARN`, and `ERROR` messages for applicable events.
 

@@ -6,6 +6,7 @@
 
 - Upgrade `@eliware/common` to 17.0.0 and set the package version to 17.0.1.
 - Refresh the package lock for the updated runtime dependency.
+- Show how derived libraries can install `@eliware/common` as a runtime dependency.
 
 ## 17.0.0 — 2026-12-04
 
