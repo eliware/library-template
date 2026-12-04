@@ -2,7 +2,8 @@ import { createLogger, redactValue } from "@eliware/common";
 
 export const defaultLogger = createLogger({ format: "json", keys: ["name"] });
 
-export default function createGreeting(name = "world", { logger = defaultLogger } = {}) {
+export default function createGreeting(name = "world", options = {}) {
+  const logger = options?.logger ?? defaultLogger;
   logger.debug("Creating greeting", redactValue({ name }, { keys: ["name"] }));
 
   if (typeof name !== "string") {

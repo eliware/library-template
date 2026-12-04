@@ -16,6 +16,8 @@ test("uses the default name and logger when omitted", () => {
 
   try {
     expect(createGreeting()).toBe("Hello, world!");
+    expect(createGreeting("Eli", {})).toBe("Hello, Eli!");
+    expect(createGreeting("Eli", { logger: undefined })).toBe("Hello, Eli!");
   } finally {
     defaultLogger.silent = wasSilent;
   }
