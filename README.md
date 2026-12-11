@@ -37,7 +37,7 @@ See [setup guidance](docs/usage.md) for the steps.
 
 ## Usage
 
-The template package is not currently published to npm. The repository has a workflow that can publish matching version tags.
+The template package is not currently published to npm. The npm workflow validates matching version tags and then attempts publication.
 Read the [user guide](docs/README.md) and [release notes](RELEASE_NOTES.md).
 
 ## Development

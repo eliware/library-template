@@ -11,7 +11,7 @@ This directory explains the sample API and how to adapt this template.
 
 ## Template status
 
-This repository provides a sample library. The `@eliware/library-template` package is not currently published on npm. The repository has a workflow that can publish matching version tags. Create a derived repository and set its package name before you install or publish the derived package.
+This repository provides a sample library. The `@eliware/library-template` package is not currently published on npm. The npm workflow validates matching version tags and then attempts publication. Create a derived repository and set its package name before you install or publish the derived package.
 
 ## Validate changes
 

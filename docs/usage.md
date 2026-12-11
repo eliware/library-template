@@ -128,7 +128,8 @@ Remove or adapt the npm workflow when the derived library does not publish to np
 ## Troubleshoot installation
 
 If npm reports `E404`, check the package name, registry, publication status, and access settings.
-The template package is not currently published, so install a derived package only after its owner publishes it.
+The template package is not currently published. Its npm workflow can pass validation but fail publication with `E404`.
+Install a derived package only after its owner publishes it.
 
 If Node.js cannot resolve an import, check the installed package name and the `exports` field.
 Read the [API reference](api.md) to confirm the package root export.
