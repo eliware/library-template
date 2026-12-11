@@ -1,5 +1,12 @@
 # Release Notes
 
+## 18.0.0 — 2026-12-11
+
+### Changed
+
+- Upgrade `@eliware/test` to 18.0.0 and refresh locked dependencies.
+- Set the package version to 18.0.0 and the repository directive version to 18.0.
+
 ## 17.0.1 — 2026-12-04
 
 ### Changed
