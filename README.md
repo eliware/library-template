@@ -2,7 +2,7 @@
 
 ## @eliware/library-template [![npm](https://img.shields.io/npm/v/@eliware/library-template)](https://www.npmjs.com/package/@eliware/library-template) [![License](https://img.shields.io/github/license/eliware/library-template)](https://github.com/eliware/library-template/blob/main/LICENSE) [![CI](https://github.com/eliware/library-template/actions/workflows/ci.yaml/badge.svg)](https://github.com/eliware/library-template/actions/workflows/ci.yaml)
 
-A starting point for Eliware Node.js libraries that use native ESM and shared common utilities.
+Template for Node.js ESM libraries with a sample API, type declarations, tests, and Eliware Common examples.
 
 ## Table of Contents
 

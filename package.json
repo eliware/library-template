@@ -1,20 +1,15 @@
 {
   "name": "@eliware/library-template",
-  "version": "18.0.0",
+  "version": "19.0.0",
   "type": "module",
-  "description": "A starting point for Eliware Node.js libraries that use native ESM and shared common utilities.",
+  "description": "Template for Node.js ESM libraries with a sample API, type declarations, tests, and Eliware Common examples.",
   "keywords": [
-    "eliware",
-    "library",
-    "template",
     "nodejs",
+    "library-template",
     "esm",
-    "common",
-    "shared-utilities",
-    "logging",
-    "paths",
-    "signals",
-    "snowflake"
+    "types",
+    "tests",
+    "eliware-common"
   ],
   "private": false,
   "publishConfig": {
@@ -46,10 +41,10 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^18.0.0"
+    "@eliware/common": "^19.0.0"
   },
   "devDependencies": {
-    "@eliware/test": "^18.0.0",
+    "@eliware/test": "^19.0.0",
     "typescript": "^7.0.2"
   },
   "jest": {
@@ -99,7 +94,7 @@
     "url": "https://github.com/eliware/library-template/issues"
   },
   "eliware": {
-    "id": "E-100",
+    "id": "E-101",
     "apply": [
       "general",
       "library",
