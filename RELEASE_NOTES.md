@@ -1,5 +1,12 @@
 # Release Notes
 
+## 20.0.0 — 2026-12-17
+
+### Changed
+
+- Upgrade `@eliware/common` and `@eliware/test` to 20.0.0.
+- Upgrade TypeScript to 7.1.2.
+
 ## 19.2.0 — 2026-12-16
 
 ### Changed
