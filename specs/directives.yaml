@@ -1,4 +1,4 @@
-version: "22.0"
+version: "23.0"
 description: Local requirements for the Eliware library template.
 directives:
   - id: E-101.0
