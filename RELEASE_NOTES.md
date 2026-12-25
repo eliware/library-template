@@ -5,8 +5,8 @@
 ### Changed
 
 - Upgrade `@eliware/common` and `@eliware/test` to 26.0.0.
-- Remove the validation-only Dev target from the Knit push workflow.
-- Use lowercase eliware project names in reader-facing prose.
+- Remove the validation-only `dev` deployment from the Knit push workflow.
+- Use lowercase eliware project names in reader-facing descriptions.
 
 ## 24.0.0 — 2026-12-20
 
