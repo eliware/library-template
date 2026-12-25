@@ -1,5 +1,5 @@
-version: "24.0"
-description: Local requirements for the Eliware library template.
+version: "26.0"
+description: Local requirements for the eliware library template.
 directives:
   - id: E-101.0
     dos:

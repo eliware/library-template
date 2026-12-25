@@ -1,8 +1,8 @@
 {
   "name": "@eliware/library-template",
-  "version": "24.0.0",
+  "version": "26.0.0",
   "type": "module",
-  "description": "Template for Node.js ESM libraries with a sample API, type declarations, tests, and Eliware Common examples.",
+  "description": "Template for Node.js ESM libraries with a sample API, type declarations, tests, and eliware common examples.",
   "keywords": [
     "nodejs",
     "library-template",
@@ -41,10 +41,10 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^24.0.0"
+    "@eliware/common": "^26.0.0"
   },
   "devDependencies": {
-    "@eliware/test": "^24.0.0",
+    "@eliware/test": "^26.0.0",
     "typescript": "^7.1.2"
   },
   "jest": {
