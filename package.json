@@ -2,7 +2,7 @@
   "name": "@eliware/library-template",
   "version": "26.0.0",
   "type": "module",
-  "description": "Template for Node.js ESM libraries with a sample API, type declarations, tests, and eliware common examples.",
+  "description": "Template for Node.js ESM libraries with a sample API, type declarations, tests, and examples from @eliware/common.",
   "keywords": [
     "nodejs",
     "library-template",
